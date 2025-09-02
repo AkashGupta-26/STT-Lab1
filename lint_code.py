@@ -10,7 +10,7 @@ def multiply(a, b):
     """Return the product of two numbers."""
     return a * b
 
-class myClass:
+class MyClass:
     """A simple class with a single value."""
 
     def __init__(self, value):
@@ -33,7 +33,7 @@ class myClass:
         """Print the stored value."""
         print(self.value)
 
-class myClass2:
+class MyClass2:
     """A class with two values."""
 
     def __init__(self, value1, value2):
@@ -51,13 +51,13 @@ class myClass2:
         print(self.value1, self.value2)
 
 if __name__ == "__main__":
-    mc = myClass(10)
+    mc = MyClass(10)
     mc.double()
     mc.print_value()
     mc.update(20)
     mc.print_value()
 
-    mc2 = myClass2(30, 40)
+    mc2 = MyClass2(30, 40)
     mc2.print_values()
     mc2.update_values(50, 60)
     mc2.print_values()
